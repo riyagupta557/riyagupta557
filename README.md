@@ -63,7 +63,7 @@ An end-to-end logistics analytics project investigating late deliveries and inco
 
 [View Project →](https://github.com/riyagupta557/logistics-delivery-performance-analysis)
 
-### 1. HR Attrition Analysis
+### 2. HR Attrition Analysis
 
 **Tools:** Power BI · Power Query · DAX
 
