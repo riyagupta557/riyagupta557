@@ -45,6 +45,24 @@ Aspiring Data Analyst with hands-on experience building end-to-end analytics pro
 
 ## Featured Projects
 
+### 1. Logistics Delivery Performance Analysis
+
+**Tools:** Excel · SQL · Power BI
+
+An end-to-end logistics analytics project investigating late deliveries and inconsistent delivery performance in an e-commerce operation.
+
+**Key Areas of Analysis:**
+- Overall delivery performance and late delivery trends.
+- Regional and seller-wise delivery performance.
+- Seller handover delays and their relationship with delivery outcomes.
+- Product category performance and customer review patterns.
+
+<p align="center">
+  <img src="./assets/olist_dashboard_2.png" width="100%" alt="Logistics Delivery Performance Dashboard">
+</p>
+
+[View Project →](https://github.com/riyagupta557/logistics-delivery-performance-analysis)
+
 ### 1. HR Attrition Analysis
 
 **Tools:** Power BI · Power Query · DAX
@@ -58,30 +76,10 @@ An HR analytics project examining employee attrition patterns and workforce char
 - Factors associated with employee turnover.
 
 <p align="center">
-  <img src="./assets/olist_dashboard_2.png" width="100%" alt="HR Attrition Analysis Dashboard">
+  <img src="./assets/Dashboard_page1.png" width="100%" alt="HR Attrition Analysis Dashboard">
 </p>
 
 [View Project →](https://github.com/riyagupta557/hr-attrition-analysis)
-
----
-
-### 2. Logistics Delivery Performance Analysis
-
-**Tools:** Excel · PostgreSQL · Power BI
-
-An end-to-end logistics analytics project investigating late deliveries and inconsistent delivery performance in an e-commerce operation.
-
-**Key Areas of Analysis:**
-- Overall delivery performance and late delivery trends.
-- Regional and seller-wise delivery performance.
-- Seller handover delays and their relationship with delivery outcomes.
-- Product category performance and customer review patterns.
-
-<p align="center">
-  <img src="./assets/Dashboard_page1.png" width="100%" alt="Logistics Delivery Performance Dashboard">
-</p>
-
-[View Project →](YOUR_LOGISTICS_REPOSITORY_URL)
 
 ---
 ## Other Projects
