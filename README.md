@@ -43,7 +43,7 @@ Aspiring Data Analyst with hands-on experience building end-to-end analytics pro
 
 ---
 
-## 03. Featured Projects
+## Featured Projects
 
 ### 1. HR Attrition Analysis
 
@@ -58,7 +58,7 @@ An HR analytics project examining employee attrition patterns and workforce char
 - Factors associated with employee turnover.
 
 <p align="center">
-  <img src="./assets/hr-attrition-dashboard.png" width="100%" alt="HR Attrition Analysis Dashboard">
+  <img src="./assets/olist_dashboard_2.png" width="100%" alt="HR Attrition Analysis Dashboard">
 </p>
 
 [View Project →](https://github.com/riyagupta557/hr-attrition-analysis)
@@ -78,31 +78,55 @@ An end-to-end logistics analytics project investigating late deliveries and inco
 - Product category performance and customer review patterns.
 
 <p align="center">
-  <img src="./assets/logistics-delivery-dashboard.png" width="100%" alt="Logistics Delivery Performance Dashboard">
+  <img src="./assets/Dashboard_page1.png" width="100%" alt="Logistics Delivery Performance Dashboard">
 </p>
 
 [View Project →](YOUR_LOGISTICS_REPOSITORY_URL)
 
 ---
+## Other Projects
 
-## 04. Certifications & Learning
+<p>
+  <strong>Urban Cart E-commerce Analytics</strong><br>
+  End-to-end e-commerce sales analytics using Excel, MySQL and Tableau.
+  <a href="https://github.com/riyagupta557/urban_cart_e-commerce_analytics">View Repository →</a>
+</p>
+
+<p>
+  <strong>SaaS Customer Churn Analysis</strong><br>
+  Customer churn analysis using Python, PostgreSQL and Power BI.
+  <a href="https://github.com/riyagupta557/saas_customer_churn_analysis">View Repository →</a>
+</p>
+
+<p>
+  <strong>Banking Analytics SQL</strong><br>
+  SQL-based analysis of banking data to explore business insights.
+  <a href="https://github.com/riyagupta557/banking-analytics-sql">View Repository →</a>
+</p>
+
+---
+
+## Certifications 
 
 - **Google Data Analytics Professional Certificate** – In Progress (Coursera).
 
 ---
 
-## 05. Let's Connect
+## Let's Connect
 
 I'm open to connecting with analytics professionals, exchanging ideas, and exploring opportunities in Data Analytics.
 
-<p align="left">
-  <a href="YOUR_LINKEDIN_URL">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="mailto:YOUR_EMAIL">
-    <img src="https://img.shields.io/badge/Email-Contact-168B80?style=flat-square&logo=gmail&logoColor=white" alt="Email">
-  </a>
-  <a href="https://github.com/riyagupta557">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub">
-  </a>
+<p>
+  <strong>LinkedIn:</strong>
+  <a href="YOUR-LINKEDIN-URL">View Profile</a>
+</p>
+
+<p>
+  <strong>GitHub:</strong>
+  <a href="https://github.com/riyagupta557">riyagupta557</a>
+</p>
+
+<p>
+  <strong>Email:</strong>
+  <a href="mailto:YOUR-EMAIL-ADDRESS">Send an Email</a>
 </p>
