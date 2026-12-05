@@ -125,7 +125,7 @@ A marketing analytics project examining advertising performance, customer acquis
 
 ## Certifications 
 
-- **Google Data Analytics Professional Certificate** – [View Certificate](YOUR_CERTIFICATE_URL)
+- **Google Data Analytics Professional Certificate** – [View Certificate](https://www.coursera.org/account/accomplishments/specialization/certificate/VOFZPZNVK8HF)
 
 ---
 
