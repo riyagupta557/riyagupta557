@@ -81,6 +81,25 @@ An HR analytics project examining employee attrition patterns and workforce char
 
 [View Project →](https://github.com/riyagupta557/hr-attrition-analysis)
 
+### 3. Marketing Campaign Performance Analysis
+
+**Tools:** Python · PostgreSQL · Power BI
+
+A marketing analytics project examining advertising performance, customer acquisition efficiency, and campaign profitability to identify which marketing investments generate paying customers and revenue.
+
+**Key Areas of Analysis:**
+- Channel-wise and campaign-wise advertising spend and engagement.
+- Customer acquisition cost (CAC), ROAS, and ROI.
+- Customer conversion funnel from impressions to paid subscriptions.
+- Monthly performance trends and organic & referral acquisition.
+
+<p align="center">
+  <img src="./assets/dashboard_page1_spend_&_return.png" width="100%" alt="HR Attrition Analysis Dashboard">
+</p>
+
+
+[View Project →](https://github.com/riyagupta557/marketing-campaign-performance-analysis)
+
 ---
 ## Other Projects
 
@@ -106,7 +125,7 @@ An HR analytics project examining employee attrition patterns and workforce char
 
 ## Certifications 
 
-- **Google Data Analytics Professional Certificate** – In Progress (Coursera).
+- **Google Data Analytics Professional Certificate** – [View Certificate](YOUR_CERTIFICATE_URL)
 
 ---
 
@@ -124,7 +143,3 @@ I'm open to connecting with analytics professionals, exchanging ideas, and explo
   <a href="https://github.com/riyagupta557">riyagupta557</a>
 </p>
 
-<p>
-  <strong>Email:</strong>
-  <a href="mailto:YOUR-EMAIL-ADDRESS">Send an Email</a>
-</p>
