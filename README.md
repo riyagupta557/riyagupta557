@@ -1,3 +1,9 @@
+<!-- PROFILE BANNER -->
+<p align="center">
+  <img src="./assets/dark%20banner.jpg" width="100%" alt="Data Analytics Profile Banner">
+</p>
+
+
 <h1 align="center">Hi there, I'm Riya Gupta 👋</h1>
 
 <p align="center">
