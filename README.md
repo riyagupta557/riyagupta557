@@ -63,7 +63,7 @@ An end-to-end logistics analytics project investigating late deliveries and inco
 - Product category performance and customer review patterns.
 
 <p align="center">
-  <img src="./assets/olist_dashboard_2.png" width="100%" alt="Logistics Delivery Performance Dashboard">
+  <img src="./assets/executive_overview.png" width="100%" alt="Logistics Delivery Performance Dashboard">
 </p>
 
 [View Project →](https://github.com/riyagupta557/logistics-delivery-performance-analysis)
