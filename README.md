@@ -1,9 +1,8 @@
-<!-- PROFILE BANNER -->
-<p align="center">
-  <img src="./assets/banner.png" width="100%" alt="Data Analytics Profile Banner">
-</p>
+<h1 align="center">Hi there, I'm Riya Gupta 👋</h1>
 
----
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=1E5BBA&center=true&vCenter=true&width=600&lines=Data+Analyst;Turning+Data+into+Actionable+Insights" alt="Typing SVG" />
+</p>
 
 ## ABOUT ME
 
